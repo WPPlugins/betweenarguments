@@ -1,0 +1,1096 @@
+# Copyright (C) 2026 BetweenArguments.com
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BetweenArguments 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/betweenarguments\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T20:29:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: betweenarguments\n"
+
+#. Plugin Name of the plugin
+#: betweenarguments.php
+#: includes/class-betweenarguments-admin.php:36
+#: includes/class-betweenarguments-admin.php:356
+#: includes/class-betweenarguments-admin.php:439
+#: includes/class-betweenarguments-privacy.php:44
+msgid "BetweenArguments"
+msgstr ""
+
+#. Author URI of the plugin
+#: betweenarguments.php
+msgid "https://betweenarguments.com"
+msgstr ""
+
+#. Description of the plugin
+#: betweenarguments.php
+msgid "Check the reasoning of a post before you publish it, and give moderators a private reasoning and tone check for comments. Uses the BetweenArguments.com service."
+msgstr ""
+
+#. Author of the plugin
+#: betweenarguments.php
+msgid "BetweenArguments.com"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:46
+msgid "Settings"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:114
+msgid "BetweenArguments no longer accepts this site’s connection. Comment checks are stopped and post checks run from each author’s browser as a guest until it is reconnected."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:116
+#: assets/js/comments.js:122
+#: assets/js/panel.js:883
+#: assets/js/panel.js:995
+msgid "Reconnect"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:129
+msgid "no wait between checks"
+msgstr ""
+
+#. translators: %s: number of minutes.
+#: includes/class-betweenarguments-admin.php:134
+#, php-format
+msgid "a %s-minute wait between checks"
+msgid_plural "a %s-minute wait between checks"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of seconds.
+#: includes/class-betweenarguments-admin.php:137
+#, php-format
+msgid "a %s-second wait between checks"
+msgid_plural "a %s-second wait between checks"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of characters.
+#: includes/class-betweenarguments-admin.php:153
+#, php-format
+msgid "up to %s characters per check"
+msgstr ""
+
+#. translators: %s: list of kinds of check.
+#: includes/class-betweenarguments-admin.php:159
+#, php-format
+msgid "checks: %s"
+msgstr ""
+
+#. translators: 1: remaining deep reviews, 2: monthly deep reviews.
+#: includes/class-betweenarguments-admin.php:163
+#, php-format
+msgid "%1$s of %2$s deep reviews left this month"
+msgstr ""
+
+#. translators: 1: checks used, 2: monthly allowance.
+#: includes/class-betweenarguments-admin.php:167
+#, php-format
+msgid "%1$s of %2$s checks used this month"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:186
+msgid "BetweenArguments no longer accepts the saved connection (it was revoked or expired). Connect again below."
+msgstr ""
+
+#. translators: %s: plan name.
+#: includes/class-betweenarguments-admin.php:197
+#, php-format
+msgid "Connected with an API token (%s)."
+msgstr ""
+
+#. translators: 1: account name, 2: account email, 3: plan name.
+#: includes/class-betweenarguments-admin.php:202
+#, php-format
+msgid "Connected as %1$s (%2$s), %3$s."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:203
+msgid "a BetweenArguments account"
+msgstr ""
+
+#. translators: %s: name of the connection in the BetweenArguments account.
+#: includes/class-betweenarguments-admin.php:215
+#, php-format
+msgid "Shown in the account’s connected apps as “%s”."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:221
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:226
+msgid "Connected apps in your BetweenArguments account"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:226
+#: includes/class-betweenarguments-admin.php:291
+#: includes/class-betweenarguments-public-form.php:76
+#: includes/class-betweenarguments-public-form.php:100
+#: includes/class-betweenarguments-result.php:293
+#: assets/js/comments.js:80
+#: assets/js/connect.js:107
+#: assets/js/panel.js:571
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:234
+msgid "Not connected. Checks run as a guest, without an account."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:235
+msgid "Your own account is not connected. Your checks use the site’s connection, or run as a guest when the site has none."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:240
+msgid "Without a connection, authors can still check posts: the check then runs from their own browser as a guest, counted per their own network, so it costs the site nothing. Comment checks run from this server and need a connection, because guest checks from a server would be counted against the server’s address and shared with every other site on the same host."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:243
+msgid "Connect to BetweenArguments"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:245
+msgid "Opens BetweenArguments.com in a new tab, where you sign in or create a free account and approve this site. The site keeps the token on its server."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:250
+msgid "Advanced: paste a token"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:251
+msgid "Paste a plugin token (starts with bap_, created under Account, Connected apps on BetweenArguments.com) or an API token (starts with ba_, from the API subscription). An API token has no wait between checks, which suits checking many comments."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:253
+msgid "Token"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:255
+msgid "Save token"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:273
+msgid "What each BetweenArguments plan includes"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:291
+#: includes/class-betweenarguments-comments-screen.php:130
+msgid "Details"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:357
+msgid "BetweenArguments checks a passage for the strength of its reasoning and for likely logical fallacies. This plugin adds that check to the post editor and gives moderators a private check for comments."
+msgstr ""
+
+#. translators: %s: base URL.
+#: includes/class-betweenarguments-admin.php:363
+#, php-format
+msgid "This site calls BetweenArguments at %s, set in wp-config.php or by a filter. Remove the setting to use BetweenArguments.com."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:368
+msgid "Connection"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:369
+msgid "The site’s connection is used for comment checks, and for post checks by authors who have not connected an account of their own."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:376
+msgid "Who may run checks"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:378
+msgid "Check posts in the editor"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:382
+msgid "Check comments on the Comments screen"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:388
+msgid "Editor"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:390
+msgid "Remember the last check of each post"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:390
+msgid "Stored privately with the post, so the panel shows it when the post is opened again. Only people who can edit the post see it."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:391
+msgid "Let authors connect their own BetweenArguments account on their profile"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:391
+msgid "Their checks then use their own limits and saved reviews instead of sharing the site’s wait and allowance."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:394
+msgid "Comments"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:395
+msgid "Moderators can check comments from the Comments screen once the site is connected. Results are visible only to staff and nothing is shown on the public site."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:399
+msgid "Check new comments automatically, in the background"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:401
+msgid "Each new comment is queued and checked by WP-Cron after it is posted; the commenter never waits. Results appear on the Comments screen."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:402
+msgid "Each new comment is queued and checked by WP-Cron after it is posted; the commenter never waits. Recommended only with an API token: other accounts wait between checks and have smaller allowances, so a busy site falls behind."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:404
+msgid "Hold a comment for moderation when its tone is rude"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:404
+msgid "Only for comments checked automatically, and only when the account has tone ratings. The comment can already be visible for the short time before the check runs. Nothing else happens on its own."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:407
+msgid "Comment form"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:409
+msgid "Add a “Check my reasoning” button below the comment field"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:409
+msgid "A visitor can check their own comment before posting. Their browser sends the text straight to BetweenArguments.com as a guest, counted per the visitor’s own network, so it does not use this site’s connection or cost the site anything. The box says so before anything is sent, links to the BetweenArguments privacy policy, and shows the service’s own suggestion to create an account when the visitor reaches the guest limit. The result is shown only to that visitor."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:415
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:416
+msgid "The plugin sends BetweenArguments only the text being checked and the kind of check, plus the token when one is connected. It sends no page addresses, no names or e-mail addresses of commenters, and no analytics. Checking comments sends your visitors’ words to BetweenArguments, so mention it in your privacy policy; suggested text is under Settings, Privacy."
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:419
+#: includes/class-betweenarguments-public-form.php:100
+msgid "BetweenArguments privacy policy"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:422
+msgid "Terms of use"
+msgstr ""
+
+#: includes/class-betweenarguments-admin.php:440
+msgid "Connect your own BetweenArguments account so your reasoning checks in the editor use your own limits and are saved to your account, instead of sharing the site’s connection."
+msgstr ""
+
+#. translators: %s: technical error message from the HTTP library.
+#: includes/class-betweenarguments-client.php:233
+#, php-format
+msgid "Could not reach BetweenArguments. Try again in a moment. (%s)"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-betweenarguments-client.php:253
+#, php-format
+msgid "BetweenArguments sent an answer the plugin could not read (HTTP %d). Try again in a moment."
+msgstr ""
+
+#: includes/class-betweenarguments-client.php:258
+#: includes/class-betweenarguments-rest.php:351
+msgid "BetweenArguments could not handle the request. Try again in a moment."
+msgstr ""
+
+#: includes/class-betweenarguments-comment-queue.php:337
+msgid "The comment has no text to check."
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:76
+msgid "Reasoning check"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:117
+#: includes/class-betweenarguments-comments-screen.php:272
+msgid "Queued"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:119
+#: includes/class-betweenarguments-comments-screen.php:273
+msgid "Check failed"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:130
+msgid "of the reasoning check"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:132
+msgid "Held for moderation by the automatic check because the tone was rude."
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:135
+msgid "Tone signals:"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:139
+msgid "This check had no tone ratings, which matter most for moderation. They need an account with tone ratings."
+msgstr ""
+
+#. translators: 1: characters checked, 2: characters in the comment.
+#: includes/class-betweenarguments-comments-screen.php:143
+#, php-format
+msgid "The comment was too long for the account, so the first %1$s of %2$s characters were checked."
+msgstr ""
+
+#. translators: 1: time ago, 2: kind of check, 3: plan.
+#: includes/class-betweenarguments-comments-screen.php:148
+#, php-format
+msgid "Checked %1$s ago · %2$s · %3$s"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:156
+#: includes/class-betweenarguments-comments-screen.php:271
+msgid "Not checked"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:171
+#: includes/class-betweenarguments-comments-screen.php:269
+msgid "Rude tone"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:174
+msgid "Personal attack"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:177
+msgid "Tone stands out"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:179
+#: includes/class-betweenarguments-comments-screen.php:270
+#: includes/class-betweenarguments-privacy.php:130
+msgid "Checked"
+msgstr ""
+
+#. translators: 1: strength label, 2: number of fallacies.
+#: includes/class-betweenarguments-comments-screen.php:183
+#, php-format
+msgid "%1$s · %2$s fallacy"
+msgid_plural "%1$s · %2$s fallacies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-betweenarguments-comments-screen.php:200
+msgid "Check again"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:200
+#: includes/class-betweenarguments-comments-screen.php:235
+#: includes/class-betweenarguments-editor.php:115
+#: assets/js/editor.js:84
+#: assets/js/panel.js:1136
+msgid "Check reasoning"
+msgstr ""
+
+#. translators: %s: comment author.
+#: includes/class-betweenarguments-comments-screen.php:207
+#, php-format
+msgid "Check the reasoning of the comment by %s"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:220
+msgid "You may not check this comment."
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:267
+msgid "All reasoning checks"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:268
+msgid "Needs attention"
+msgstr ""
+
+#: includes/class-betweenarguments-comments-screen.php:275
+msgid "Filter by reasoning check"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/class-betweenarguments-comments-screen.php:368
+#: assets/js/comments.js:97
+#, php-format,js-format
+msgid "%s comment is waiting for a reasoning check."
+msgid_plural "%s comments are waiting for a reasoning check."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-betweenarguments-editor.php:128
+msgid "The reasoning check needs JavaScript."
+msgstr ""
+
+#: includes/class-betweenarguments-jobs.php:354
+msgid "BetweenArguments no longer knows this review for this account. Start the check again."
+msgstr ""
+
+#: includes/class-betweenarguments-jobs.php:369
+msgid "The review is taking longer than usual. It will appear on BetweenArguments as soon as it is written."
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:34
+msgid "This text describes the BetweenArguments plugin. Keep the paragraphs for the features you have turned on."
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:35
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:36
+msgid "We use BetweenArguments (betweenarguments.com) to check the reasoning of posts before we publish them. When an editor runs a check, the text of the post is sent to BetweenArguments, from our server or, when the site is not connected to an account, from the editor’s browser."
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:37
+msgid "Our moderators may also use BetweenArguments to check the reasoning and tone of comments. When a comment is checked, its text, without your name, e-mail address or IP address, is sent from our server to BetweenArguments, which uses an analysis service of its own to rate it. The result is stored with the comment and seen only by our staff; it is never shown publicly. You can ask us to export or erase it with your other comment data."
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:38
+msgid "Our comment form may offer a “Check my reasoning” button. If you press it, your browser sends the text you wrote directly to BetweenArguments, which also receives your IP address as with any website. We do not see or store the result."
+msgstr ""
+
+#. translators: %s: link to the BetweenArguments privacy policy.
+#: includes/class-betweenarguments-privacy.php:41
+#, php-format
+msgid "See the BetweenArguments privacy policy: %s"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:55
+#: includes/class-betweenarguments-privacy.php:69
+#: includes/class-betweenarguments-privacy.php:122
+msgid "BetweenArguments comment checks"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:126
+msgid "Comment"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:134
+#: includes/class-betweenarguments-public-form.php:60
+#: assets/js/panel.js:680
+msgid "Strength"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:138
+#: includes/class-betweenarguments-public-form.php:63
+#: includes/class-betweenarguments-result.php:256
+#: assets/js/panel.js:698
+msgid "Likely fallacies"
+msgstr ""
+
+#: includes/class-betweenarguments-privacy.php:142
+#: includes/class-betweenarguments-public-form.php:65
+#: includes/class-betweenarguments-result.php:277
+#: assets/js/panel.js:721
+msgid "Tone"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:58
+msgid "Write your comment first."
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:59
+#: assets/js/comments.js:106
+#: assets/js/panel.js:1192
+msgid "Checking…"
+msgstr ""
+
+#. translators: 1: strength label, 2: steps, 3: maximum steps.
+#: includes/class-betweenarguments-public-form.php:62
+#, php-format
+msgid "Strength: %1$s, %2$s of %3$s"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:64
+#: includes/class-betweenarguments-result.php:271
+#: assets/js/panel.js:717
+msgid "No likely fallacies found."
+msgstr ""
+
+#. translators: 1: length of the text, 2: limit.
+#: includes/class-betweenarguments-public-form.php:67
+#, php-format
+msgid "Your text has %1$s characters. A check without an account takes up to %2$s."
+msgstr ""
+
+#. translators: %s: number of characters.
+#: includes/class-betweenarguments-public-form.php:69
+#, php-format
+msgid "Check the first %s characters"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:70
+#: assets/js/panel.js:1085
+msgid "Continue on BetweenArguments"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:71
+msgid "Open your text on BetweenArguments"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:72
+msgid "Opened on BetweenArguments in a new tab. Nothing is analyzed until you press the button there."
+msgstr ""
+
+#. translators: %s: time such as 4:12.
+#: includes/class-betweenarguments-public-form.php:74
+#, php-format
+msgid "You can check again in %s."
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:75
+#: assets/js/panel.js:922
+msgid "Try again"
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:77
+msgid "BetweenArguments could not be reached. Try again in a moment."
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:78
+msgid "Only you can see this result. It is not posted with your comment."
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:99
+msgid "Optional: check the reasoning of your comment before you post it. Pressing the button sends your text from your browser to BetweenArguments.com, a separate service; nothing is posted, and the result is shown only to you."
+msgstr ""
+
+#: includes/class-betweenarguments-public-form.php:101
+msgid "Check my reasoning"
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:330
+#: assets/js/panel.js:779
+msgid "BetweenArguments shows this review on the site."
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:380
+msgid "There is no text to check yet."
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:396
+msgid "Checks from the server need a connected BetweenArguments account."
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:461
+#: includes/class-betweenarguments-rest.php:473
+msgid "This check is no longer available. Start it again."
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:492
+msgid "The deep review did not finish in time. Try again, or continue on BetweenArguments.com."
+msgstr ""
+
+#. translators: %s: site title.
+#: includes/class-betweenarguments-rest.php:540
+#, php-format
+msgid "WordPress: %s"
+msgstr ""
+
+#. translators: %s: site title.
+#: includes/class-betweenarguments-rest.php:540
+#, php-format
+msgid "WordPress: %s (personal)"
+msgstr ""
+
+#: includes/class-betweenarguments-rest.php:610
+#: includes/class-betweenarguments-rest.php:680
+#: assets/js/connect.js:138
+msgid "The connection request expired. Start again."
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:169
+#: assets/js/panel.js:174
+msgid "Quick check with tone"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:171
+#: assets/js/panel.js:177
+msgid "Deep review"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:173
+#: assets/js/panel.js:179
+msgid "Quick check"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:188
+msgid "Guest (no account)"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:200
+#: assets/js/panel.js:202
+msgid "Free account"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:202
+#: assets/js/panel.js:204
+msgid "API access"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:245
+msgid "Strength:"
+msgstr ""
+
+#. translators: 1: rating steps, 2: maximum steps.
+#: includes/class-betweenarguments-result.php:249
+#, php-format
+msgid "(%1$d of %2$d)"
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:287
+#: assets/js/panel.js:731
+msgid "Nothing stands out in the tone."
+msgstr ""
+
+#: includes/class-betweenarguments-result.php:293
+msgid "Full report on BetweenArguments"
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:175
+msgid "That does not look like a BetweenArguments token. Plugin tokens start with bap_ and API tokens with ba_, followed by 64 letters and digits."
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:192
+msgid "BetweenArguments did not accept the token."
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:200
+msgid "Connected."
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:212
+msgid "Disconnected."
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:217
+msgid "Disconnected here. BetweenArguments could not be reached to revoke the token, so remove it under Account, Connected apps on BetweenArguments.com."
+msgstr ""
+
+#: includes/class-betweenarguments-service.php:220
+msgid "Disconnected here. API tokens stay valid until you delete them in your BetweenArguments account."
+msgstr ""
+
+#: assets/js/classic.js:39
+msgid "Selected text"
+msgstr ""
+
+#: assets/js/comments.js:98
+msgid "No comments are waiting for a reasoning check."
+msgstr ""
+
+#: assets/js/comments.js:102
+msgid "The checks wait until the site is connected to BetweenArguments."
+msgstr ""
+
+#: assets/js/comments.js:104
+msgid "Checks are paused."
+msgstr ""
+
+#. translators: %s: date.
+#: assets/js/comments.js:104
+#, js-format
+msgid "They continue on %s."
+msgstr ""
+
+#. translators: %s: time such as 0:42.
+#: assets/js/comments.js:108
+#, js-format
+msgid "Next check in %s."
+msgstr ""
+
+#: assets/js/comments.js:110
+msgid "Next check starting…"
+msgstr ""
+
+#: assets/js/comments.js:115
+msgid "Comment checks run from this server, so they need the site’s own BetweenArguments account or API token: guest checks from a server would share one allowance with every other site on the same host."
+msgstr ""
+
+#: assets/js/comments.js:117
+msgid "Connect the site"
+msgstr ""
+
+#: assets/js/comments.js:120
+msgid "BetweenArguments no longer accepts this site’s connection, so comment checks are stopped until it is reconnected."
+msgstr ""
+
+#. translators: 1: plan, 2: seconds.
+#: assets/js/comments.js:127
+#, js-format
+msgid "With this connection (%1$s) there is a %2$s-second wait between checks."
+msgid_plural "With this connection (%1$s) there is a %2$s-second wait between checks."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/comments.js:129
+msgid "An API token removes the wait."
+msgstr ""
+
+#: assets/js/comments.js:134
+msgid "Add a token in the settings"
+msgstr ""
+
+#: assets/js/comments.js:138
+msgid "About API access"
+msgstr ""
+
+#: assets/js/comments.js:145
+msgid "These checks run without tone ratings, which matter most for moderation, because this connection does not include them."
+msgstr ""
+
+#: assets/js/comments.js:150
+msgid "Try again now"
+msgstr ""
+
+#: assets/js/comments.js:158
+msgid "Cancel the waiting checks"
+msgstr ""
+
+#: assets/js/comments.js:191
+#: assets/js/panel.js:398
+msgid "The check could not be started. Try again."
+msgstr ""
+
+#: assets/js/connect.js:43
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: assets/js/connect.js:87
+msgid "Open the approval page, sign in or create an account, and approve this site."
+msgstr ""
+
+#: assets/js/connect.js:88
+msgid "Approve the connection in the new tab. Sign in or create an account there if you need to."
+msgstr ""
+
+#: assets/js/connect.js:92
+msgid "The page should show this code:"
+msgstr ""
+
+#: assets/js/connect.js:104
+msgid "Open the approval page"
+msgstr ""
+
+#: assets/js/connect.js:114
+msgid "Cancel"
+msgstr ""
+
+#. translators: %s: time left such as 9:42.
+#: assets/js/connect.js:141
+#, js-format
+msgid "Waiting for approval… The request expires in %s."
+msgstr ""
+
+#: assets/js/connect.js:165
+msgid "Connected. Reloading…"
+msgstr ""
+
+#: assets/js/connect.js:177
+msgid "The connection was not completed."
+msgstr ""
+
+#: assets/js/connect.js:190
+#: assets/js/connect.js:216
+msgid "Reloading…"
+msgstr ""
+
+#. translators: %d: number of blocks.
+#: assets/js/editor.js:64
+#, js-format
+msgid "Selected blocks (%d)"
+msgstr ""
+
+#: assets/js/editor.js:65
+msgid "Selected block"
+msgstr ""
+
+#: assets/js/panel.js:192
+msgid "guest"
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: assets/js/panel.js:314
+#, js-format
+msgid "BetweenArguments answered with an error (HTTP %d). Try again in a moment."
+msgstr ""
+
+#: assets/js/panel.js:337
+msgid "Could not reach BetweenArguments from this browser. Check the connection and try again."
+msgstr ""
+
+#: assets/js/panel.js:360
+msgid "Could not load the check settings."
+msgstr ""
+
+#: assets/js/panel.js:489
+#: assets/js/panel.js:556
+msgid "Could not reach BetweenArguments from this browser. Try again in a moment."
+msgstr ""
+
+#: assets/js/panel.js:624
+msgid "Not now"
+msgstr ""
+
+#. translators: 1: strength label, 2: steps, 3: maximum steps.
+#: assets/js/panel.js:677
+#, js-format
+msgid "Strength: %1$s, %2$d of %3$d"
+msgstr ""
+
+#: assets/js/panel.js:691
+msgid "Bottom line:"
+msgstr ""
+
+#: assets/js/panel.js:694
+msgid "Main claim:"
+msgstr ""
+
+#: assets/js/panel.js:711
+msgid "Fix:"
+msgstr ""
+
+#: assets/js/panel.js:736
+msgid "Strengths"
+msgstr ""
+
+#: assets/js/panel.js:755
+msgid "Method:"
+msgstr ""
+
+#: assets/js/panel.js:764
+msgid "Open the full report"
+msgstr ""
+
+#: assets/js/panel.js:780
+#: assets/js/panel.js:907
+#: assets/js/panel.js:1112
+#: assets/js/panel.js:1175
+msgid "Open on BetweenArguments"
+msgstr ""
+
+#: assets/js/panel.js:812
+msgid "Kind of check"
+msgstr ""
+
+#. translators: %s: plan names.
+#: assets/js/panel.js:819
+#, js-format
+msgid "Locked: part of %s"
+msgstr ""
+
+#: assets/js/panel.js:819
+msgid "Locked"
+msgstr ""
+
+#. translators: 1: remaining deep reviews, 2: monthly limit.
+#: assets/js/panel.js:821
+#, js-format
+msgid "%1$s of %2$s left this month"
+msgstr ""
+
+#. translators: %s: plan, such as "Free account".
+#: assets/js/panel.js:855
+#, js-format
+msgid "Checks use your own BetweenArguments connection (%s)."
+msgstr ""
+
+#. translators: %s: plan, such as "Free account".
+#: assets/js/panel.js:858
+#, js-format
+msgid "Checks use the site’s BetweenArguments connection (%s)."
+msgstr ""
+
+#: assets/js/panel.js:860
+msgid "Not connected: checks run from your browser as a guest, counted per your network. Your text goes from this browser to BetweenArguments.com."
+msgstr ""
+
+#: assets/js/panel.js:881
+#: assets/js/panel.js:993
+msgid "The BetweenArguments connection was revoked, so checks now run from your browser as a guest."
+msgstr ""
+
+#. translators: 1: length, 2: limit.
+#: assets/js/panel.js:897
+#, js-format
+msgid "This text has %1$s characters; the limit is %2$s."
+msgstr ""
+
+#: assets/js/panel.js:925
+msgid "This text is already being checked. The plugin will ask again in a moment."
+msgstr ""
+
+#: assets/js/panel.js:928
+msgid "This looks like a problem in the plugin. Please report it."
+msgstr ""
+
+#. translators: %s: date.
+#: assets/js/panel.js:931
+#, js-format
+msgid "The allowance resets on %s."
+msgstr ""
+
+#: assets/js/panel.js:937
+msgid "The check did not work."
+msgstr ""
+
+#: assets/js/panel.js:976
+msgid "Loading…"
+msgstr ""
+
+#. translators: %s: mode name.
+#: assets/js/panel.js:1011
+#, js-format
+msgid "%s is not part of this account."
+msgstr ""
+
+#: assets/js/panel.js:1021
+msgid "A deep review takes a few minutes and is written in the background. You can keep writing meanwhile."
+msgstr ""
+
+#: assets/js/panel.js:1022
+msgid "A deep review can take up to two minutes. You can keep writing meanwhile."
+msgstr ""
+
+#: assets/js/panel.js:1032
+msgid "What to check"
+msgstr ""
+
+#: assets/js/panel.js:1034
+msgid "Whole post"
+msgstr ""
+
+#. translators: %s: number of characters.
+#: assets/js/panel.js:1050
+#: assets/js/panel.js:1063
+#, js-format
+msgid "%s character"
+msgid_plural "%s characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: characters in the text, 2: limit.
+#: assets/js/panel.js:1062
+#, js-format
+msgid "%1$s of %2$s characters"
+msgstr ""
+
+#. translators: %s: label such as "Selected blocks".
+#: assets/js/panel.js:1075
+#, js-format
+msgid "Check %s instead"
+msgstr ""
+
+#. translators: %s: number of characters.
+#: assets/js/panel.js:1080
+#, js-format
+msgid "Check the first part (%s characters)"
+msgstr ""
+
+#. translators: 1: length, 2: limit.
+#: assets/js/panel.js:1092
+#, js-format
+msgid "This text has %1$s characters, more than the %2$s this account can check at once."
+msgstr ""
+
+#: assets/js/panel.js:1101
+msgid "Preparing the link…"
+msgstr ""
+
+#. translators: %s: number of characters.
+#: assets/js/panel.js:1104
+#, js-format
+msgid "The site takes up to %s characters, so the first part was sent. Nothing is analyzed until you press the button there."
+msgstr ""
+
+#: assets/js/panel.js:1105
+msgid "Nothing is analyzed until you press the button on the site."
+msgstr ""
+
+#: assets/js/panel.js:1111
+msgid "Opened on BetweenArguments in a new tab."
+msgstr ""
+
+#: assets/js/panel.js:1136
+msgid "Check the selection"
+msgstr ""
+
+#: assets/js/panel.js:1138
+msgid "Write something first."
+msgstr ""
+
+#. translators: %s: time such as 0:42.
+#: assets/js/panel.js:1147
+#, js-format
+msgid "Next check possible in %s."
+msgstr ""
+
+#: assets/js/panel.js:1165
+msgid "Finding the arguments in this text."
+msgstr ""
+
+#: assets/js/panel.js:1165
+msgid "Writing your deep review."
+msgstr ""
+
+#: assets/js/panel.js:1169
+msgid "Review progress"
+msgstr ""
+
+#: assets/js/panel.js:1173
+msgid "This takes a few minutes. You can keep writing, or close the editor and come back within the hour: the result waits here. It also appears on BetweenArguments as soon as it is written."
+msgstr ""
+
+#. translators: %s: elapsed time such as 0:42.
+#: assets/js/panel.js:1189
+#, js-format
+msgid "Deep review in progress: %s. It can take up to two minutes."
+msgstr ""
+
+#: assets/js/panel.js:1190
+msgid "Deep review progress"
+msgstr ""
+
+#: assets/js/panel.js:1203
+msgid "selection"
+msgstr ""
+
+#. translators: %s: number of characters.
+#: assets/js/panel.js:1205
+#: assets/js/panel.js:1252
+#, js-format
+msgid "first %s characters"
+msgstr ""
+
+#: assets/js/panel.js:1211
+msgid "same text as a recent check, so no wait started"
+msgstr ""
+
+#. translators: 1: date and time, 2: kind of check.
+#: assets/js/panel.js:1251
+#, js-format
+msgid "Last check: %1$s, %2$s"
+msgstr ""
+
+#: assets/js/panel.js:1254
+msgid "The post has changed since this check."
+msgstr ""

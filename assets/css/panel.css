@@ -1,0 +1,169 @@
+/* BetweenArguments panel in the block editor sidebar, pre-publish panel and classic meta box. */
+.betweenarguments-sidebar {
+	padding: 16px;
+}
+.betweenarguments-panel {
+	font-size: 13px;
+	line-height: 1.5;
+}
+.betweenarguments-panel p {
+	margin: 0 0 8px;
+}
+.betweenarguments-muted {
+	color: #50575e;
+}
+.betweenarguments-block {
+	display: block;
+}
+.betweenarguments-panel fieldset {
+	margin: 0 0 12px;
+	padding: 0;
+	border: 0;
+}
+.betweenarguments-panel legend {
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+.betweenarguments-mode {
+	margin: 0 0 6px;
+}
+.betweenarguments-mode input[type="radio"] {
+	margin: 0 6px 0 0;
+}
+.betweenarguments-mode.is-locked label {
+	color: #50575e;
+}
+.betweenarguments-mode .betweenarguments-block {
+	margin-left: 22px;
+	font-size: 12px;
+}
+.betweenarguments-count {
+	font-variant-numeric: tabular-nums;
+}
+.betweenarguments-count.is-over {
+	color: #963a1d;
+	font-weight: 600;
+}
+.betweenarguments-go {
+	margin: 4px 0 12px;
+}
+.betweenarguments-go .betweenarguments-block {
+	margin-top: 4px;
+}
+.betweenarguments-offers {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 6px;
+	margin: 0 0 8px;
+}
+.betweenarguments-offers .components-button {
+	height: auto;
+	min-height: 32px;
+	white-space: normal;
+	text-align: left;
+}
+.betweenarguments-toolong,
+.betweenarguments-locked,
+.betweenarguments-wait {
+	margin: 0 0 12px;
+	padding: 8px 10px;
+	border-left: 3px solid #d9a514;
+	background: #fcf9e8;
+}
+.betweenarguments-running {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 0 0 12px;
+}
+.betweenarguments-running progress,
+.betweenarguments-running .betweenarguments-block {
+	width: 100%;
+}
+.betweenarguments-running.is-review > span:not(.betweenarguments-block) {
+	flex: 1;
+}
+.betweenarguments-nudge {
+	margin: 12px 0 0;
+	padding: 8px 10px;
+	border: 1px solid #dadfd3;
+	border-radius: 4px;
+	background: #f7f6ee;
+	color: #13281f;
+}
+.betweenarguments-nudge__title {
+	font-weight: 600;
+}
+.betweenarguments-nudge__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 !important;
+}
+.betweenarguments-outcome {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #e0e0e0;
+}
+.betweenarguments-result__title {
+	font-weight: 600;
+}
+.betweenarguments-result__label {
+	color: #50575e;
+}
+.betweenarguments-result__heading {
+	margin: 12px 0 4px;
+	font-size: 13px;
+	font-weight: 600;
+}
+.betweenarguments-result__list {
+	margin: 0 0 8px;
+	padding-left: 18px;
+	list-style: disc;
+}
+.betweenarguments-result__list li {
+	margin-bottom: 6px;
+}
+.betweenarguments-result__none {
+	padding: 8px 10px;
+	background: #f6f7f7;
+}
+.betweenarguments-steps {
+	display: inline-flex;
+	gap: 3px;
+	margin-left: 8px;
+	vertical-align: middle;
+}
+.betweenarguments-steps__step {
+	display: inline-block;
+	width: 14px;
+	height: 8px;
+	border-radius: 2px;
+	background: #dcdcde;
+}
+.betweenarguments-steps__step.is-on {
+	background: #27634d;
+}
+.betweenarguments-steps--1 .is-on,
+.betweenarguments-steps--2 .is-on {
+	background: #c9562f;
+}
+.betweenarguments-steps--3 .is-on {
+	background: #b58500;
+}
+.betweenarguments-tag {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 0 6px;
+	border-radius: 9px;
+	background: #f0f0f1;
+	font-size: 11px;
+}
+.betweenarguments-handoff .components-button {
+	height: auto;
+}
+.betweenarguments-classic .betweenarguments-panel {
+	padding-top: 4px;
+}

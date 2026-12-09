@@ -1,0 +1,108 @@
+/* BetweenArguments settings, profile and Comments screen. */
+.betweenarguments-settings .betweenarguments-connect,
+#your-profile .betweenarguments-connect {
+	max-width: 46rem;
+	padding: 12px 16px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+.betweenarguments-connect__who {
+	font-weight: 600;
+}
+.betweenarguments-code {
+	font-size: 1.15em;
+	letter-spacing: 0.08em;
+}
+.betweenarguments-advanced,
+.betweenarguments-plans {
+	margin-top: 12px;
+}
+.betweenarguments-advanced summary,
+.betweenarguments-plans summary {
+	cursor: pointer;
+}
+.betweenarguments-plans ul {
+	margin-left: 1.5em;
+	list-style: disc;
+}
+.betweenarguments-legend {
+	margin: 8px 0 4px;
+	font-weight: 600;
+}
+.betweenarguments-role {
+	display: inline-block;
+	margin: 0 16px 6px 0;
+}
+.betweenarguments-queue[hidden] {
+	display: none;
+}
+.betweenarguments-queue p {
+	margin: 0.4em 0;
+}
+.betweenarguments-queue__timer {
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+}
+.column-betweenarguments {
+	width: 14em;
+}
+.betweenarguments-badge {
+	display: inline-block;
+	padding: 1px 8px;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	background: #f6f7f7;
+	color: #2c3338;
+	font-size: 12px;
+	line-height: 1.6;
+}
+.betweenarguments-badge.is-high {
+	border-color: #e2aaa3;
+	background: #f6d9d4;
+	color: #86211d;
+	font-weight: 600;
+}
+.betweenarguments-badge.is-some {
+	border-color: #e6cf8b;
+	background: #f8eecb;
+	color: #735107;
+}
+.betweenarguments-badge.is-ok {
+	border-color: #b5d3bd;
+	background: #e2efe2;
+	color: #1f5c41;
+}
+.betweenarguments-badge.is-queued {
+	border-style: dashed;
+}
+.betweenarguments-badge.is-failed {
+	border-color: #e2aaa3;
+	color: #86211d;
+}
+.betweenarguments-cell__note {
+	display: block;
+	margin-top: 4px;
+	color: #50575e;
+	font-size: 12px;
+}
+.betweenarguments-details {
+	margin-top: 4px;
+}
+.betweenarguments-details summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+.betweenarguments-details p,
+.betweenarguments-details ul {
+	margin: 4px 0;
+}
+.betweenarguments-list {
+	margin-left: 1.2em;
+	list-style: disc;
+}
+.betweenarguments-subhead {
+	font-weight: 600;
+}
+.betweenarguments-held {
+	color: #86211d;
+}

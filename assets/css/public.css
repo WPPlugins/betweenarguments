@@ -1,0 +1,74 @@
+/* "Check my reasoning" on the comment form. Inherits the theme's fonts and colors. */
+.betweenarguments-selfcheck[hidden] {
+	display: none;
+}
+.betweenarguments-selfcheck {
+	margin: 0.75em 0 1em;
+	font-size: 0.9em;
+}
+.betweenarguments-selfcheck__note {
+	margin: 0 0 0.5em;
+	opacity: 0.85;
+}
+.betweenarguments-selfcheck__button {
+	font: inherit;
+	cursor: pointer;
+}
+.betweenarguments-selfcheck__button[disabled] {
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+.betweenarguments-selfcheck__result:not(:empty) {
+	margin-top: 0.75em;
+	padding: 0.75em 1em;
+	border: 1px solid currentColor;
+	border-color: color-mix(in srgb, currentColor 30%, transparent);
+	border-radius: 4px;
+}
+.betweenarguments-selfcheck__result p,
+.betweenarguments-selfcheck__result ul {
+	margin: 0 0 0.5em;
+}
+.betweenarguments-selfcheck__heading,
+.betweenarguments-selfcheck__strength {
+	font-weight: 600;
+}
+.betweenarguments-selfcheck__steps {
+	display: inline-flex;
+	gap: 3px;
+	margin-left: 0.5em;
+	vertical-align: middle;
+}
+.betweenarguments-selfcheck__steps span {
+	display: inline-block;
+	width: 0.9em;
+	height: 0.5em;
+	border: 1px solid currentColor;
+	border-radius: 2px;
+	opacity: 0.35;
+}
+.betweenarguments-selfcheck__steps span.is-on {
+	background: currentColor;
+	opacity: 0.9;
+}
+.betweenarguments-selfcheck__link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+.betweenarguments-selfcheck__private,
+.betweenarguments-selfcheck__wait {
+	opacity: 0.8;
+}
+.betweenarguments-selfcheck .screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	white-space: nowrap;
+}
